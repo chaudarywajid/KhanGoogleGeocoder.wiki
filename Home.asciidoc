@@ -22,19 +22,19 @@ KhanGoogleGeocoder reverse geocoder is extremely easy to integrate and consume.
 
 ### Initialize the Constructor
 
-`//Please replace the api key with your own key`
-`Geocoder geocoder = new Geocoder("PrtyuiC34pYY7ujnhyz-tYeNqUrxghtrfdpqu2K");`
+`//Please replace the api key with your own key  
+`Geocoder geocoder = new Geocoder("PrtyuiC34pYY7ujnhyz-tYeNqUrxghtrfdpqu2K");`  
 
-`//Get main model status`
-`var model = await geocoder.ReverseGeocode(latitude, longitude);`
-`Console.WriteLine("Model Status: " + model.status);`
-`Debug.WriteLine("Model Status: " + model.status);`
+`//Get main model status  ` 
+`var model = await geocoder.ReverseGeocode(latitude, longitude);  `
+`Console.WriteLine("Model Status: " + model.status);  `
+`Debug.WriteLine("Model Status: " + model.status);  `
 
 
-`//Get formatted address`
-`var address = await geocoder.ReverseGeocodeAddress(latitude, longitude);`
-`Console.WriteLine("Address: " + address);`
-`Debug.WriteLine("Address: " + address);`
+`//Get formatted address`  
+`var address = await geocoder.ReverseGeocodeAddress(latitude, longitude);  `
+`Console.WriteLine("Address: " + address);  `
+`Debug.WriteLine("Address: " + address);  `
 
 
 `//Get the street name`
